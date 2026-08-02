@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Bybond 百邦地产建筑空间标志</title>
+  <desc id="d">以两个建筑体构成字母B，中间负空间形成门与道路，体现地产、空间和连接</desc>
+  <rect width="1200" height="320" rx="36" fill="#F8F6F0"/>
+  <g transform="translate(48 42)">
+    <path d="M22 14h88c64 0 104 30 104 78 0 27-13 47-39 61 34 12 52 36 52 68 0 52-43 85-113 85H22Z" transform="scale(.76)" fill="#12372D"/>
+    <path d="M67 55h43c33 0 53 14 53 39 0 26-20 40-53 40H67Zm0 124h54c36 0 56 15 56 42 0 28-20 43-56 43H67Z" transform="scale(.76)" fill="#F8F6F0"/>
+    <path d="M51 231 107 168l56 63" fill="none" stroke="#D5A62A" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M107 168v63" stroke="#D5A62A" stroke-width="13"/>
+    <rect x="96" y="216" width="22" height="20" fill="#F8F6F0"/>
+    <path d="M42 31h12M42 58h12M42 85h12M42 112h12M42 139h12" stroke="#D5A62A" stroke-width="6"/>
+  </g>
+  <g transform="translate(286 67)">
+    <text x="0" y="92" fill="#12372D" font-family="Montserrat,Inter,Arial,sans-serif" font-size="94" font-weight="750" letter-spacing="6">BYBOND</text>
+    <path d="M3 119h648" stroke="#D5A62A" stroke-width="5"/>
+    <text x="3" y="174" fill="#12372D" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="35" font-weight="650" letter-spacing="10">百邦地产</text>
+    <text x="259" y="174" fill="#6E756F" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="5">REAL ESTATE · GHANA</text>
+  </g>
+</svg>

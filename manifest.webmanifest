@@ -1,0 +1,27 @@
+{
+  "name": "Bybond 百邦地产房源平台",
+  "short_name": "百邦地产",
+  "description": "加纳住宅租赁、房屋买卖及商业地产信息平台",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F6F0",
+  "theme_color": "#12372D",
+  "icons": [
+    {
+      "src": "./bybond-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./bybond-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

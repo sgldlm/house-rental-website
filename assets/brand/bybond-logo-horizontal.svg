@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">Bybond 百邦地产横向标志</title>
+  <desc id="desc">由房屋轮廓与字母B组成的绿色标志，搭配Bybond和百邦地产字样</desc>
+  <rect width="960" height="260" rx="32" fill="#ffffff"/>
+  <g transform="translate(42 34)">
+    <path d="M18 81 96 16l78 65v89a18 18 0 0 1-18 18H36a18 18 0 0 1-18-18Z" fill="#1f5f47"/>
+    <path d="M59 66h42c30 0 48 13 48 35 0 13-7 23-19 29 15 5 23 15 23 29 0 21-18 35-50 35H59Zm38 47c14 0 21-5 21-14s-7-14-21-14H89v28Zm5 59c14 0 21-6 21-16s-7-15-22-15H89v31Z" fill="#d6ff41"/>
+    <path d="M18 81 96 16l78 65" fill="none" stroke="#101010" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(252 44)">
+    <text x="0" y="91" fill="#101010" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-4">Bybond</text>
+    <rect x="2" y="112" width="474" height="7" rx="3.5" fill="#d6ff41"/>
+    <text x="2" y="165" fill="#1f5f47" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="35" font-weight="700" letter-spacing="7">百邦地产</text>
+    <text x="230" y="165" fill="#737373" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="2">PROPERTY PLATFORM</text>
+  </g>
+</svg>

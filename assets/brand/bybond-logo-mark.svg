@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Bybond图标</title>
+  <desc id="desc">由房屋轮廓与字母B组成的绿色方形图标</desc>
+  <rect width="512" height="512" rx="112" fill="#f5f5f3"/>
+  <path d="M88 220 256 80l168 140v175a37 37 0 0 1-37 37H125a37 37 0 0 1-37-37Z" fill="#1f5f47"/>
+  <path d="M174 187h91c64 0 103 28 103 75 0 28-15 50-41 62 31 10 50 33 50 62 0 46-39 75-108 75h-95Zm82 102c30 0 45-11 45-31s-15-30-45-30h-20v61Zm10 126c31 0 46-12 46-33 0-20-16-32-48-32h-28v65Z" fill="#d6ff41"/>
+  <path d="M88 220 256 80l168 140" fill="none" stroke="#101010" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,7 @@
+archive/
+*.log
+.DS_Store
+Thumbs.db
+index-before-*.html
+admin/
+README-*维护说明.txt
